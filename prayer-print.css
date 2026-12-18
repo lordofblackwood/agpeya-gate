@@ -1,0 +1,54 @@
+.hour-print-tools { display: none; }
+
+/* Only the full-hour reader renders a reading paragraph inside each passage. */
+@media screen {
+  body:has(main > section.section > .reading) .hour-print-tools {
+    display: flex;
+    justify-content: flex-end;
+    max-width: 640px;
+    margin: 0 auto;
+    padding: env(safe-area-inset-top) 24px 0;
+  }
+  .hour-print-tools button { min-height: 44px; }
+}
+
+@media print {
+  .hour-print-tools { display: none; }
+  body:has(main > section.section > .reading) {
+    background: white;
+    color: black;
+    color-scheme: light;
+  }
+  .shell:has(main > section.section > .reading) {
+    max-width: none;
+    min-height: auto;
+    margin: 0;
+    padding: 0;
+    overflow: visible;
+    border: 0;
+    background: white;
+  }
+  .shell:has(main > section.section > .reading) > :not(main),
+  main:has(> section.section > .reading) > :not(h1, section.section) { display: none; }
+  main:has(> section.section > .reading) { padding: 0; }
+  main:has(> section.section > .reading) h1 { font-size: 22pt; }
+  main > section.section:has(> .reading) {
+    margin: 12pt 0 0;
+    padding: 0;
+    border: 0;
+  }
+  main > section.section:has(> .reading) h2 {
+    font-size: 15pt;
+    break-after: avoid;
+    margin: 0 0 4pt;
+  }
+  main > section.section > .reading {
+    margin: 0;
+    color: black;
+    font: 12pt/1.5 Georgia, serif;
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+    widows: 3;
+    orphans: 3;
+  }
+}

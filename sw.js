@@ -1,8 +1,8 @@
 const SCOPE=new URL(self.registration.scope);
 const BASE=SCOPE.pathname;
 const CACHE_PREFIX='agpeya-gate-'+encodeURIComponent(BASE)+'-';
-const CACHE=CACHE_PREFIX+(typeof "b9f7b791c4b3"==='undefined'?'dev':"b9f7b791c4b3");
-const PRECACHE=typeof ["/agpeya-gate/","/agpeya-gate/manifest.webmanifest","/agpeya-gate/favicon.svg","/agpeya-gate/icon-192.png","/agpeya-gate/icon-512.png","/agpeya-gate/prayer-sources.json","/agpeya-gate/assets/index-BxOH3fkg.js","/agpeya-gate/assets/index-QIZxXZiw.css","/agpeya-gate/assets/local-api-DnCrNhmB.js","/agpeya-gate/assets/reminder-client-BJa9j1N4.js"]==='undefined'?[]:["/agpeya-gate/","/agpeya-gate/manifest.webmanifest","/agpeya-gate/favicon.svg","/agpeya-gate/icon-192.png","/agpeya-gate/icon-512.png","/agpeya-gate/prayer-sources.json","/agpeya-gate/assets/index-BxOH3fkg.js","/agpeya-gate/assets/index-QIZxXZiw.css","/agpeya-gate/assets/local-api-DnCrNhmB.js","/agpeya-gate/assets/reminder-client-BJa9j1N4.js"];
+const CACHE=CACHE_PREFIX+(typeof "f813d014cfd7"==='undefined'?'dev':"f813d014cfd7");
+const PRECACHE=typeof ["/agpeya-gate/","/agpeya-gate/manifest.webmanifest","/agpeya-gate/favicon.svg","/agpeya-gate/icon-192.png","/agpeya-gate/icon-512.png","/agpeya-gate/prayer-sources.json","/agpeya-gate/prayer-print.css","/agpeya-gate/assets/index-BxOH3fkg.js","/agpeya-gate/assets/index-QIZxXZiw.css","/agpeya-gate/assets/local-api-DnCrNhmB.js","/agpeya-gate/assets/reminder-client-BJa9j1N4.js"]==='undefined'?[]:["/agpeya-gate/","/agpeya-gate/manifest.webmanifest","/agpeya-gate/favicon.svg","/agpeya-gate/icon-192.png","/agpeya-gate/icon-512.png","/agpeya-gate/prayer-sources.json","/agpeya-gate/prayer-print.css","/agpeya-gate/assets/index-BxOH3fkg.js","/agpeya-gate/assets/index-QIZxXZiw.css","/agpeya-gate/assets/local-api-DnCrNhmB.js","/agpeya-gate/assets/reminder-client-BJa9j1N4.js"];
 const inScope=url=>url.origin===SCOPE.origin&&url.pathname.startsWith(BASE);
 const cached=async request=>(await caches.open(CACHE)).match(request);
 function readingUrl(value){
