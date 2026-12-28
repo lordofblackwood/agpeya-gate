@@ -2,5 +2,10 @@
   <link rel="stylesheet" crossorigin href="/agpeya-gate/assets/index-QIZxXZiw.css">
   <link rel="stylesheet" href="./prayer-print.css">
 </head><body>
-  <div class="hour-print-tools"><button type="button" class="text-button" onclick="window.print()">Print this hour</button></div>
-  <div id="root"></div></body></html>
+  <div class="hour-print-tools">
+    <form id="passage-navigation">
+      <label for="passage-choice">Jump to passage</label>
+      <div class="passage-controls"><select id="passage-choice"></select><button type="submit" class="text-button">Go</button></div>
+    </form>
+    <button type="button" class="text-button" onclick="window.print()">Print this hour</button></div>
+  <div id="root"></div><script type="module" src="./passage-navigation.js"></script></body></html>

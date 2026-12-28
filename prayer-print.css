@@ -4,12 +4,19 @@
 @media screen {
   body:has(main > section.section > .reading) .hour-print-tools {
     display: flex;
-    justify-content: flex-end;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    justify-content: space-between;
     max-width: 640px;
     margin: 0 auto;
     padding: env(safe-area-inset-top) 24px 0;
   }
-  .hour-print-tools button { min-height: 44px; }
+  #passage-navigation { flex: 1 1 16rem; min-width: 0; }
+  #passage-navigation label { display: block; }
+  .passage-controls { display: flex; align-items: center; gap: 8px; }
+  .passage-controls select { flex: 1; min-width: 0; width: 100%; font: inherit; }
+  .hour-print-tools button, .passage-controls select { min-height: 44px; }
 }
 
 @media print {
